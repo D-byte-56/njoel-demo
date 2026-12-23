@@ -1,0 +1,20 @@
+{
+ "name": "N. Joel Landscaping LLC",
+ "short_name": "N. Joel",
+ "start_url": "/njoel-demo/",
+ "display": "browser",
+ "background_color": "#0d1a12",
+ "theme_color": "#0d1a12",
+ "icons": [
+  {
+   "src": "/njoel-demo/img/icono-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "/njoel-demo/img/icono-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}
