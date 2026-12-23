@@ -3,8 +3,8 @@
  "short_name": "N. Joel",
  "start_url": "/njoel-demo/",
  "display": "browser",
- "background_color": "#0d1a12",
- "theme_color": "#0d1a12",
+ "background_color": "#ffffff",
+ "theme_color": "#ffffff",
  "icons": [
   {
    "src": "/njoel-demo/img/icono-192.png",
